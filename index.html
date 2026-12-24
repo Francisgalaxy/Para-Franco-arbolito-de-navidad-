@@ -42,13 +42,13 @@
 
     .title {
       font-size: clamp(0.95rem, 2.2vw, 1.35rem);
-      color: #ffd166;
-      text-shadow: 0 0 12px rgba(255, 209, 102, 0.6);
+      color: #fef3c7;
+      text-shadow: 0 0 12px rgba(254, 243, 199, 0.55);
       margin-bottom: 14px;
       letter-spacing: 1px;
     }
 
-    /* Tela Aida negra con trama sutil de punto de cruz y borde cosido */
+    /* Tela Aida negra con trama sutil de punto de cruz */
     .tree-wrap {
       display: inline-block;
       padding: 20px 24px;
@@ -69,10 +69,10 @@
           transparent 1px,
           transparent 10px
         );
-      border: 2px dashed rgba(255, 209, 102, 0.35);
+      border: 2px dashed rgba(254, 243, 199, 0.35);
       box-shadow:
         inset 0 0 28px rgba(0, 0, 0, 0.9),
-        0 0 40px rgba(255, 209, 102, 0.09);
+        0 0 40px rgba(254, 243, 199, 0.09);
       max-width: 96vw;
     }
 
@@ -87,28 +87,49 @@
       text-align: center;
     }
 
-    /* Hilos de bordado para el árbol */
-    .star   { color: #ffe066; text-shadow: 0 0 8px #ffd166, 0 0 18px #fca311; }
-    .leaf   { color: #2dc653; text-shadow: 1px 1px 0 #0b3d18, 0 0 4px rgba(45, 198, 83, 0.3); }
-    .leaf-d { color: #1b8a3a; text-shadow: 1px 1px 0 #072910; }
-    .leaf-l { color: #52e075; text-shadow: 1px 1px 0 #14532d; }
-    .trunk  { color: #b07d4f; text-shadow: 1px 1px 0 #4a2c11; }
+    /* Estrella blanco-cálido */
+    .star {
+      color: #fffbeb;
+      text-shadow: 0 0 8px #fef08a, 0 0 18px #fde68a;
+    }
 
-    /* Destellos dorados en distintos tonos de amarillo */
+    /* Follaje verde pino oscuro como en la foto */
+    .leaf   { color: #166534; text-shadow: 1px 1px 0 #052e16; }
+    .leaf-d { color: #14532d; text-shadow: 1px 1px 0 #021d0d; }
+    .leaf-l { color: #15803d; text-shadow: 1px 1px 0 #052e16; }
+    .trunk  { color: #5c3a21; text-shadow: 1px 1px 0 #2b180b; }
+
+    /* Guirnalda en espiral y luces blanco cálido */
+    .garland {
+      color: #fffbeb;
+      text-shadow: 0 0 6px #fef08a, 0 0 14px #fde047;
+    }
+    .warm-light {
+      color: #fef3c7;
+      text-shadow: 0 0 8px #fde68a;
+    }
+
+    /* Esferas rojas satinadas y bayas rojas */
+    .b-red-bright {
+      color: #ef233c;
+      text-shadow: 1px 1px 0 #590d22, 0 0 10px rgba(239, 35, 60, 0.75);
+    }
+    .b-red-deep {
+      color: #b91c1c;
+      text-shadow: 1px 1px 0 #450a0a, 0 0 8px rgba(185, 28, 28, 0.6);
+    }
+    .berry {
+      color: #dc2626;
+      text-shadow: 1px 1px 0 #450a0a;
+    }
+
+    /* Destellos dorados suaves de fondo */
     .sparkle-1 { color: #fffbeb; text-shadow: 0 0 10px #fef08a; }
     .sparkle-2 { color: #fef08a; text-shadow: 0 0 12px #fde047; }
-    .sparkle-3 { color: #fde047; text-shadow: 0 0 12px #facc15; }
-    .sparkle-4 { color: #facc15; text-shadow: 0 0 14px #eab308; }
-    .sparkle-5 { color: #fbbf24; text-shadow: 0 0 14px #f59e0b; }
+    .sparkle-3 { color: #fde68a; text-shadow: 0 0 12px #facc15; }
 
-    /* Esferas bordadas en hilo satinado */
-    .b-red    { color: #ff4d6d; text-shadow: 1px 1px 0 #66071d, 0 0 10px #ff4d6d; }
-    .b-gold   { color: #ffd166; text-shadow: 1px 1px 0 #784b00, 0 0 10px #ffd166; }
-    .b-blue   { color: #4cc9f0; text-shadow: 1px 1px 0 #0c4a6e, 0 0 10px #4cc9f0; }
-    .b-purple { color: #c77dff; text-shadow: 1px 1px 0 #4c1d95, 0 0 10px #c77dff; }
-
-    .gift-box    { color: #00e5ff; text-shadow: 1px 1px 0 #083344, 0 0 6px #00e5ff; }
-    .gift-ribbon { color: #ff007f; text-shadow: 1px 1px 0 #500724, 0 0 6px #ff007f; }
+    .gift-box    { color: #991b1b; text-shadow: 1px 1px 0 #450a0a; }
+    .gift-ribbon { color: #ef233c; text-shadow: 0 0 6px rgba(239, 35, 60, 0.6); }
 
     .gifts-row {
       display: flex;
@@ -117,12 +138,12 @@
       gap: 18px;
       margin-top: 18px;
       padding-top: 12px;
-      border-top: 1px dashed rgba(255, 209, 102, 0.22);
+      border-top: 1px dashed rgba(254, 243, 199, 0.22);
     }
 
     .gift-btn {
       background: rgba(255, 255, 255, 0.02);
-      border: 1px dashed rgba(255, 255, 255, 0.14);
+      border: 1px dashed rgba(239, 35, 60, 0.35);
       cursor: pointer;
       padding: 8px 12px;
       border-radius: 8px;
@@ -133,7 +154,7 @@
     .gift-btn:focus-visible {
       transform: translateY(-6px) scale(1.06);
       filter: brightness(1.25);
-      border-color: #ffd166;
+      border-color: #fef08a;
       outline: none;
     }
 
@@ -147,9 +168,9 @@
       text-align: left;
     }
 
-    .g-red  { color: #ff5964; text-shadow: 0 0 8px rgba(255, 89, 100, 0.5); }
-    .g-blue { color: #38bdf8; text-shadow: 0 0 8px rgba(56, 189, 248, 0.5); }
-    .g-gold { color: #facc15; text-shadow: 0 0 8px rgba(250, 204, 21, 0.5); }
+    .g-crimson { color: #ef233c; text-shadow: 0 0 8px rgba(239, 35, 60, 0.5); }
+    .g-wine    { color: #be123c; text-shadow: 0 0 8px rgba(190, 18, 60, 0.5); }
+    .g-stars   { color: #e11d48; text-shadow: 0 0 8px rgba(254, 240, 138, 0.45); }
 
     .modal {
       position: fixed;
@@ -165,18 +186,18 @@
 
     .modal-box {
       background: #0a0a0a;
-      border: 2px dashed #ffd166;
+      border: 2px dashed #ef233c;
       border-radius: 12px;
       padding: 22px 26px;
       max-width: 420px;
       width: 100%;
       text-align: center;
-      box-shadow: 0 0 30px rgba(255, 209, 102, 0.28);
+      box-shadow: 0 0 30px rgba(239, 35, 60, 0.28);
     }
 
     .modal-box h2 {
       margin: 0 0 10px;
-      color: #ffd166;
+      color: #fef08a;
       font-size: 1.2rem;
     }
 
@@ -190,8 +211,8 @@
     .close-btn {
       font-family: "Courier New", Courier, monospace;
       font-weight: bold;
-      background: #ffd166;
-      color: #000000;
+      background: #ef233c;
+      color: #fffbeb;
       border: none;
       padding: 8px 18px;
       border-radius: 6px;
@@ -220,47 +241,43 @@
   </div>
 
   <script>
-    // === 1. ÁRBOL 3D GIRATORIO LENTO TEJIDO EN PUNTO DE CRUZ (SIN DEFORMACIÓN) ===
+    // === 1. ÁRBOL 3D GIRATORIO LENTO TEJIDO EN PUNTO DE CRUZ ===
     const pre = document.getElementById("escena");
     let angle = 0;
     let frame = 0;
     const startTime = performance.now();
 
-    const width = 72;
-    const height = 35;
+    const width = 76;
+    const height = 38;
 
-    // Escala el árbol al 70% del ancho de la pantalla y lo que dé de alto
     function fitTreeToScreen() {
       const targetWidth = window.innerWidth * 0.70;
       const calcSize = targetWidth / (width * 0.68);
-      const clamped = Math.max(5, Math.min(26, calcSize));
+      const clamped = Math.max(5, Math.min(24, calcSize));
       pre.style.fontSize = `${clamped.toFixed(2)}px`;
     }
     window.addEventListener("resize", fitTreeToScreen);
     fitTreeToScreen();
 
-    // Solo caracteres 100% monoespaciados de Courier New para que no se deforme ni "gelatinice"
     const leafClasses = ["leaf", "leaf-d", "leaf-l"];
-    const ornamentChars = ["O", "X", "*"];
-    const ornamentClasses = ["b-red", "b-gold", "b-blue", "b-purple"];
-    const troncoChar = "#";
+    const redClasses = ["b-red-bright", "b-red-deep"];
     const destelloChars = ["*", "+", "x"];
-    const sparkleClasses = ["sparkle-1", "sparkle-2", "sparkle-3", "sparkle-4", "sparkle-5"];
+    const sparkleClasses = ["sparkle-1", "sparkle-2", "sparkle-3"];
 
-    // Estrella 4x4 en punto de cruz (ancho uniforme)
+    // Estrella luminosa en la punta
     const starArt = [
-      " ** ",
-      "****",
-      " ** ",
-      "*  *"
+      "  *  ",
+      " *** ",
+      "*****",
+      " * * "
     ];
 
-    // Destellos dorados a los lados
+    // Destellos suaves a los lados
     const sparkles = [];
-    for (let i = 0; i < 75; i++) {
+    for (let i = 0; i < 60; i++) {
       let sx = Math.floor(Math.random() * width);
-      if (sx > 18 && sx < 54) {
-        sx = sx < 36 ? sx - 18 : sx + 18;
+      if (sx > 18 && sx < width - 18) {
+        sx = sx < width / 2 ? sx - 18 : sx + 18;
       }
       sparkles.push({
         x: Math.max(0, Math.min(width - 1, sx)),
@@ -272,16 +289,16 @@
       });
     }
 
-    // Regalitos cayendo a los lados bordados en punto de cruz
+    // Regalitos rojos cayendo suavemente a los lados
     const fallingGifts = [];
-    for (let i = 0; i < 6; i++) {
+    for (let i = 0; i < 4; i++) {
       const gx = i % 2 === 0
-        ? Math.floor(Math.random() * 10) + 1
-        : Math.floor(Math.random() * 10) + (width - 13);
+        ? Math.floor(Math.random() * 9) + 1
+        : Math.floor(Math.random() * 9) + (width - 12);
       fallingGifts.push({
         x: gx,
         y: Math.floor(Math.random() * height),
-        speed: Math.random() * 0.04 + 0.025
+        speed: Math.random() * 0.035 + 0.02
       });
     }
 
@@ -296,35 +313,42 @@
       ["gift-box", "gift-ribbon", "gift-box"]
     ];
 
-    // Umbral determinista por punto para aparición gradual
     function pointThreshold(a, b) {
       const n = Math.sin(a * 12.9898 + b * 78.233) * 43758.5453;
       return n - Math.floor(n);
     }
 
+    // Esferas rojas grandes y medianas repartidas en el árbol 3D (altura y ángulo)
+    const bigOrnaments = [
+      { y: 5,  thetaOffset: 0.4,  r: 1.1 },
+      { y: 8,  thetaOffset: 2.3,  r: 1.3 },
+      { y: 11, thetaOffset: 4.5,  r: 1.3 },
+      { y: 13, thetaOffset: 1.1,  r: 1.5 },
+      { y: 16, thetaOffset: 3.4,  r: 1.5 },
+      { y: 18, thetaOffset: 5.5,  r: 1.2 },
+      { y: 21, thetaOffset: 2.0,  r: 1.8 },
+      { y: 22, thetaOffset: 4.2,  r: 1.5 },
+      { y: 24, thetaOffset: 0.2,  r: 1.7 }
+    ];
+
     function renderScene() {
       const elapsed = (performance.now() - startTime) / 1000;
 
-      // Aparición progresiva:
-      // 0s -> 3s: aparecen primero algunas esferas
-      // 2.5s -> 7.5s: aparecen pocas ramas de a poco después de las esferas
-      // 6s -> 7.5s: aparece el tronco
-      // 6.5s -> 8s: aparece la estrella 4x4
-      // 7s -> 9s: aparecen los regalitos cayendo
       const ornamentProgress = Math.min(1, Math.max(0, elapsed / 3.0));
-      const branchProgress   = Math.min(1, Math.max(0, (elapsed - 2.5) / 5.0));
-      const trunkProgress    = Math.min(1, Math.max(0, (elapsed - 6.0) / 1.5));
-      const starProgress     = Math.min(1, Math.max(0, (elapsed - 6.5) / 1.5));
+      const branchProgress   = Math.min(1, Math.max(0, (elapsed - 2.2) / 4.8));
+      const garlandProgress  = Math.min(1, Math.max(0, (elapsed - 4.0) / 3.0));
+      const baseProgress     = Math.min(1, Math.max(0, (elapsed - 5.5) / 1.5));
+      const starProgress     = Math.min(1, Math.max(0, (elapsed - 6.2) / 1.5));
       const giftsProgress    = Math.min(1, Math.max(0, (elapsed - 7.0) / 2.0));
 
       const buffer = Array.from({ length: height }, () => Array(width).fill(" "));
       const zBuffer = Array.from({ length: height }, () => Array(width).fill(-Infinity));
       const typeBuffer = Array.from({ length: height }, () => Array(width).fill("leaf"));
 
-      // Destellos dorados de fondo
+      // Destellos de fondo
       sparkles.forEach((s) => {
         const brightness = Math.sin(frame * s.speed + s.phase);
-        if (brightness > 0.1) {
+        if (brightness > 0.15) {
           buffer[s.y][s.x] = brightness > 0.72 ? "*" : s.char;
           typeBuffer[s.y][s.x] = s.cls;
         }
@@ -336,8 +360,8 @@
         if (g.y >= height) {
           g.y = -3;
           g.x = Math.random() < 0.5
-            ? Math.floor(Math.random() * 10) + 1
-            : Math.floor(Math.random() * 10) + (width - 13);
+            ? Math.floor(Math.random() * 9) + 1
+            : Math.floor(Math.random() * 9) + (width - 12);
         }
 
         if (idx / fallingGifts.length > giftsProgress) return;
@@ -358,9 +382,9 @@
 
       const centerX = Math.floor(width / 2);
 
-      // Estrella 4x4 en la punta (filas 0..3)
+      // Estrella luminosa en la punta (filas 0..3)
       for (let dy = 0; dy < 4; dy++) {
-        for (let dx = 0; dx < 4; dx++) {
+        for (let dx = 0; dx < 5; dx++) {
           const ch = starArt[dy][dx];
           if (ch !== " " && pointThreshold(dy + 1, dx + 1) <= starProgress) {
             const px = centerX - 2 + dx;
@@ -373,17 +397,19 @@
         }
       }
 
-      // Ramas (cono 3D) bordadas en punto de cruz uniforme ("×")
-      const treeHeight = 25;
+      // Follaje tupido + bayas rojas + luces blanco-cálido
+      const treeHeight = 27;
       for (let y = 0; y < treeHeight; y++) {
-        const baseRadius = (y / treeHeight) * 18 + (y % 4) * 0.85;
-        const circumference = Math.floor(baseRadius * 2 * Math.PI * 1.5);
+        const baseRadius = (y / treeHeight) * 20 + (y % 3) * 0.7;
+        const circumference = Math.floor(baseRadius * 2 * Math.PI * 1.7);
 
         for (let i = 0; i < circumference; i++) {
-          const isOrnament = y > 2 && (y * 13 + i * 7) % 19 === 0;
+          const mod = (y * 17 + i * 11) % 31;
+          const isBerry = y > 2 && (mod === 3 || mod === 4);
+          const isLight = y > 1 && mod === 15;
           const threshold = pointThreshold(y, i);
 
-          if (isOrnament) {
+          if (isBerry || isLight) {
             if (threshold > ornamentProgress) continue;
           } else {
             if (threshold > branchProgress) continue;
@@ -400,9 +426,12 @@
             if (z3d > zBuffer[screenY][screenX]) {
               zBuffer[screenY][screenX] = z3d;
 
-              if (isOrnament) {
-                buffer[screenY][screenX] = ornamentChars[(y + i) % ornamentChars.length];
-                typeBuffer[screenY][screenX] = ornamentClasses[(y + i) % ornamentClasses.length];
+              if (isBerry) {
+                buffer[screenY][screenX] = "*";
+                typeBuffer[screenY][screenX] = "berry";
+              } else if (isLight) {
+                buffer[screenY][screenX] = "+";
+                typeBuffer[screenY][screenX] = "warm-light";
               } else {
                 buffer[screenY][screenX] = "×";
                 typeBuffer[screenY][screenX] = leafClasses[(y + i) % leafClasses.length];
@@ -412,24 +441,98 @@
         }
       }
 
-      // Tronco (cilindro 3D) en punto de cruz
-      for (let y = treeHeight + 4; y < height - 1; y++) {
-        const trunkRadius = 3;
-        for (let i = 0; i < 24; i++) {
-          if (pointThreshold(y, i) > trunkProgress) continue;
+      // Esferas rojas grandes y medianas bordadas sobre el árbol
+      bigOrnaments.forEach((orb, idx) => {
+        if (idx / bigOrnaments.length > ornamentProgress) return;
+        const baseRadius = (orb.y / treeHeight) * 20 + 0.5;
+        const theta = orb.thetaOffset + angle;
+        const cx3d = baseRadius * Math.cos(theta);
+        const cz3d = baseRadius * Math.sin(theta) + 30.8;
 
-          const theta = (i / 24) * 2 * Math.PI + angle;
+        const cx = Math.round(centerX + cx3d);
+        const cy = orb.y + 4;
+        const rad = Math.round(orb.r);
+
+        for (let dy = -rad; dy <= rad; dy++) {
+          for (let dx = -rad; dx <= rad; dx++) {
+            if (dx * dx + dy * dy <= orb.r * orb.r + 0.4) {
+              const px = cx + dx;
+              const py = cy + dy;
+              if (px >= 0 && px < width && py >= 0 && py < height) {
+                if (cz3d >= zBuffer[py][px] - 1.5) {
+                  zBuffer[py][px] = cz3d + 1.5;
+                  buffer[py][px] = (dx === 0 && dy === 0) ? "O" : "X";
+                  typeBuffer[py][px] = redClasses[(idx + dx + dy) % 2 === 0 ? 0 : 1];
+                }
+              }
+            }
+          }
+        }
+      });
+
+      // Guirnalda luminosa en espiral alrededor del árbol (como en la foto)
+      const spiralSteps = 170;
+      for (let s = 0; s < spiralSteps; s++) {
+        const t = s / spiralSteps;
+        if (t > garlandProgress) break;
+
+        const y = t * (treeHeight - 1);
+        const radius = (y / treeHeight) * 20 + 1.6;
+        const theta = t * 4.2 * Math.PI * 2 + angle;
+
+        const x3d = radius * Math.cos(theta);
+        const z3d = radius * Math.sin(theta) + 30;
+
+        const screenX = Math.round(centerX + x3d);
+        const screenY = Math.round(y + 4);
+
+        if (screenX >= 0 && screenX < width && screenY >= 0 && screenY < height) {
+          if (z3d > zBuffer[screenY][screenX] - 0.5) {
+            zBuffer[screenY][screenX] = z3d + 2;
+            buffer[screenY][screenX] = (s % 2 === 0) ? "*" : "+";
+            typeBuffer[screenY][screenX] = "garland";
+          }
+        }
+      }
+
+      // Base del árbol: esferas rojas gigantes al pie + tronco corto
+      const baseY = treeHeight + 4;
+      for (let y = baseY; y < height - 1; y++) {
+        const trunkRadius = 2.5;
+        for (let i = 0; i < 20; i++) {
+          if (pointThreshold(y, i) > baseProgress) continue;
+          const theta = (i / 20) * 2 * Math.PI + angle;
           const x3d = trunkRadius * Math.cos(theta);
           const z3d = trunkRadius * Math.sin(theta) + 30;
           const screenX = Math.round(centerX + x3d);
-
           if (screenX >= 0 && screenX < width && z3d > zBuffer[y][screenX]) {
             zBuffer[y][screenX] = z3d;
-            buffer[y][screenX] = troncoChar;
+            buffer[y][screenX] = "#";
             typeBuffer[y][screenX] = "trunk";
           }
         }
       }
+
+      // Dos esferas rojas grandes en la base (como al pie del árbol en la imagen)
+      const baseOrbs = [
+        { cx: centerX - 6, cy: height - 4, r: 2.3 },
+        { cx: centerX + 2, cy: height - 3, r: 1.8 }
+      ];
+      baseOrbs.forEach((bo, idx) => {
+        if (baseProgress < 0.4) return;
+        for (let dy = -2; dy <= 2; dy++) {
+          for (let dx = -2; dx <= 2; dx++) {
+            if (dx * dx + dy * dy <= bo.r * bo.r) {
+              const px = bo.cx + dx;
+              const py = bo.cy + dy;
+              if (px >= 0 && px < width && py >= 0 && py < height) {
+                buffer[py][px] = (dx === 0 && dy === 0) ? "O" : "X";
+                typeBuffer[py][px] = redClasses[idx % 2];
+              }
+            }
+          }
+        }
+      });
 
       let output = "";
       for (let y = 0; y < height; y++) {
@@ -453,10 +556,10 @@
 
     renderScene();
 
-    // === 2. REGALOS BORDADOS PARA FRANCO ===
+    // === 2. REGALOS ROJOS Y DE ESTRELLITAS AL PIE DEL ÁRBOL PARA FRANCO ===
     const regalos = [
       {
-        clase: "g-red",
+        clase: "g-crimson",
         titulo: "Para Franco",
         mensaje: "¡¡¡FRANCOOOO, ERES MI PERSONITA MÁS ESPECIAL DEL MUNDO, TE QUIERO MUCHÍSIMOOOOO, PÁSALO LINDOOOOOO!!!",
         ascii: [
@@ -469,20 +572,20 @@
         ].join("\n")
       },
       {
-        clase: "g-blue",
+        clase: "g-stars",
         titulo: "Para mi persona favorita nwn",
         mensaje: "Gracias por iluminar mis días, Franco. ¡Que esta Navidad esté llena de alegría, abrazos y momentos inolvidables!",
         ascii: [
           "   ×\\|/×   ",
-          " +---#---+ ",
-          " | F × R | ",
-          " |===#===| ",
-          " | C × O | ",
-          " +---#---+ "
+          " +---*---+ ",
+          " | * X * | ",
+          " |===X===| ",
+          " | * X * | ",
+          " +---*---+ "
         ].join("\n")
       },
       {
-        clase: "g-gold",
+        clase: "g-wine",
         titulo: "Deseos de Navidad nwn",
         mensaje: "TE DESEO FELICES FIESTAS FRANCO nwn Y UN AÑO NUEVO ESPLÉNDIDO LLENO DE COSAS BONITAS",
         ascii: [
@@ -520,7 +623,7 @@
       if (e.target === modal) modal.classList.remove("open");
     });
 
-    // === 3. CIELO CON DESTELLOS DORADOS DE DISTINTOS AMARILLOS ===
+    // === 3. CIELO CON DESTELLOS CÁLIDOS ===
     const canvas = document.getElementById("sky");
     const ctx = canvas.getContext("2d");
     let skyWidth, skyHeight;
@@ -535,15 +638,13 @@
     const starChars = ["×", "+", "*", "x"];
     const starPalette = [
       "#fffbeb",
+      "#fef3c7",
       "#fef08a",
-      "#fde047",
-      "#facc15",
-      "#ffd166",
-      "#fbbf24",
-      "#f59e0b"
+      "#fde68a",
+      "#facc15"
     ];
 
-    const fallingStars = Array.from({ length: 95 }, () => ({
+    const fallingStars = Array.from({ length: 85 }, () => ({
       x: Math.random() * skyWidth,
       y: Math.random() * skyHeight,
       speedY: 0.35 + Math.random() * 0.85,
@@ -551,7 +652,7 @@
       size: 12 + Math.floor(Math.random() * 16),
       char: starChars[Math.floor(Math.random() * starChars.length)],
       color: starPalette[Math.floor(Math.random() * starPalette.length)],
-      alpha: 0.45 + Math.random() * 0.55
+      alpha: 0.4 + Math.random() * 0.55
     }));
 
     function animateSky() {
